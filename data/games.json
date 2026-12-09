@@ -1,0 +1,1515 @@
+{
+  "5f965045-0f7a-48a4-a178-dec131a842b5": {
+    "id": "5f965045-0f7a-48a4-a178-dec131a842b5",
+    "seed": 3044821130,
+    "draw_count": 1,
+    "cursor": 4,
+    "timeline": [
+      {
+        "kind": "move",
+        "source": "T7",
+        "destination": "F4",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T4",
+        "destination": "F3",
+        "count": 1
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      }
+    ],
+    "updated_at": "2026-11-29T08:01:06.914172+00:00"
+  },
+  "30b473f2-4014-4b1e-8dea-f2a2961fb025": {
+    "id": "30b473f2-4014-4b1e-8dea-f2a2961fb025",
+    "seed": 1528275609,
+    "draw_count": 1,
+    "cursor": 2,
+    "timeline": [
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "move",
+        "source": "W",
+        "destination": "F2",
+        "count": 1
+      }
+    ],
+    "updated_at": "2026-11-29T07:58:29.224062+00:00"
+  },
+  "2f787726-1785-4f20-9d66-10c04a3ead29": {
+    "id": "2f787726-1785-4f20-9d66-10c04a3ead29",
+    "seed": 3835553530,
+    "draw_count": 1,
+    "cursor": 143,
+    "timeline": [
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "move",
+        "source": "W",
+        "destination": "F3",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "W",
+        "destination": "T3",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T7",
+        "destination": "T1",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T7",
+        "destination": "F2",
+        "count": 1
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "move",
+        "source": "T4",
+        "destination": "T7",
+        "count": 1
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "move",
+        "source": "W",
+        "destination": "F1",
+        "count": 1
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "move",
+        "source": "W",
+        "destination": "T1",
+        "count": 1
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "move",
+        "source": "W",
+        "destination": "F4",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T3",
+        "destination": "F1",
+        "count": 1
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "move",
+        "source": "W",
+        "destination": "T4",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T4",
+        "destination": "T6",
+        "count": 2
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "move",
+        "source": "W",
+        "destination": "T5",
+        "count": 1
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "move",
+        "source": "W",
+        "destination": "T1",
+        "count": 1
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "move",
+        "source": "W",
+        "destination": "T6",
+        "count": 1
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "move",
+        "source": "W",
+        "destination": "T7",
+        "count": 1
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "move",
+        "source": "W",
+        "destination": "T6",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T5",
+        "destination": "T6",
+        "count": 2
+      },
+      {
+        "kind": "move",
+        "source": "T5",
+        "destination": "F3",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T4",
+        "destination": "F3",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T5",
+        "destination": "F1",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T7",
+        "destination": "T4",
+        "count": 3
+      },
+      {
+        "kind": "move",
+        "source": "T5",
+        "destination": "T4",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T1",
+        "destination": "T4",
+        "count": 4
+      },
+      {
+        "kind": "move",
+        "source": "T3",
+        "destination": "T4",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T3",
+        "destination": "T1",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T3",
+        "destination": "F4",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T2",
+        "destination": "F4",
+        "count": 1
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "move",
+        "source": "W",
+        "destination": "T1",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T6",
+        "destination": "T1",
+        "count": 7
+      },
+      {
+        "kind": "move",
+        "source": "T6",
+        "destination": "T3",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T4",
+        "destination": "T3",
+        "count": 10
+      },
+      {
+        "kind": "move",
+        "source": "T7",
+        "destination": "T2",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T7",
+        "destination": "T5",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T5",
+        "destination": "T2",
+        "count": 2
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "move",
+        "source": "W",
+        "destination": "T2",
+        "count": 1
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "move",
+        "source": "W",
+        "destination": "T1",
+        "count": 1
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "move",
+        "source": "W",
+        "destination": "T4",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T6",
+        "destination": "T4",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T6",
+        "destination": "F2",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T3",
+        "destination": "F2",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T1",
+        "destination": "F2",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T3",
+        "destination": "F1",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T3",
+        "destination": "F2",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T6",
+        "destination": "F1",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T7",
+        "destination": "F1",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T2",
+        "destination": "T7",
+        "count": 5
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "move",
+        "source": "W",
+        "destination": "T2",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T7",
+        "destination": "T2",
+        "count": 6
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "move",
+        "source": "W",
+        "destination": "F3",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T6",
+        "destination": "F3",
+        "count": 1
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "move",
+        "source": "W",
+        "destination": "T4",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "W",
+        "destination": "T4",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "W",
+        "destination": "T4",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "W",
+        "destination": "T4",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "W",
+        "destination": "T4",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "W",
+        "destination": "F4",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "W",
+        "destination": "F2",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T4",
+        "destination": "F2",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T1",
+        "destination": "F4",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T1",
+        "destination": "F3",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T1",
+        "destination": "F1",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T3",
+        "destination": "F4",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T2",
+        "destination": "F4",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T3",
+        "destination": "F3",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T1",
+        "destination": "F3",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T2",
+        "destination": "F2",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T3",
+        "destination": "F4",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T4",
+        "destination": "F1",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T4",
+        "destination": "F3",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T3",
+        "destination": "F2",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T2",
+        "destination": "F1",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T1",
+        "destination": "F4",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T3",
+        "destination": "F4",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T4",
+        "destination": "F1",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T2",
+        "destination": "F3",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T1",
+        "destination": "F2",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T1",
+        "destination": "F4",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T2",
+        "destination": "F1",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T3",
+        "destination": "F3",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T4",
+        "destination": "F2",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T4",
+        "destination": "F4",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T3",
+        "destination": "F1",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T2",
+        "destination": "F2",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T1",
+        "destination": "F3",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T1",
+        "destination": "F4",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T2",
+        "destination": "F1",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T3",
+        "destination": "F3",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T4",
+        "destination": "F2",
+        "count": 1
+      }
+    ],
+    "updated_at": "2026-11-29T08:13:44.762239+00:00"
+  },
+  "c7095e07-91f1-4fcd-9b3a-e66ba2d3fde5": {
+    "id": "c7095e07-91f1-4fcd-9b3a-e66ba2d3fde5",
+    "seed": 2861914822,
+    "draw_count": 1,
+    "cursor": 2,
+    "timeline": [
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "move",
+        "source": "T2",
+        "destination": "T1",
+        "count": 1
+      }
+    ],
+    "updated_at": "2026-11-29T08:14:38.321407+00:00"
+  },
+  "0ccbe1c1-3856-412c-8a01-94114e52620f": {
+    "id": "0ccbe1c1-3856-412c-8a01-94114e52620f",
+    "seed": 951115237,
+    "draw_count": 1,
+    "cursor": 1,
+    "timeline": [
+      {
+        "kind": "move",
+        "source": "T2",
+        "destination": "T6",
+        "count": 1
+      }
+    ],
+    "updated_at": "2026-11-29T08:15:00.086770+00:00"
+  },
+  "ui-move-check": {
+    "id": "ui-move-check",
+    "seed": 1,
+    "draw_count": 1,
+    "cursor": 1,
+    "timeline": [
+      {
+        "kind": "move",
+        "source": "T6",
+        "destination": "T4",
+        "count": 1
+      }
+    ],
+    "updated_at": "2026-11-29T08:15:20.810080+00:00"
+  },
+  "5c888ee9-93db-429d-9ae9-226b90122493": {
+    "id": "5c888ee9-93db-429d-9ae9-226b90122493",
+    "seed": 2448518382,
+    "draw_count": 1,
+    "cursor": 37,
+    "timeline": [
+      {
+        "kind": "move",
+        "source": "T1",
+        "destination": "T6",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T7",
+        "destination": "T2",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T5",
+        "destination": "T1",
+        "count": 1
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "move",
+        "source": "W",
+        "destination": "T7",
+        "count": 1
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "move",
+        "source": "W",
+        "destination": "T5",
+        "count": 1
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "move",
+        "source": "W",
+        "destination": "T1",
+        "count": 1
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "move",
+        "source": "W",
+        "destination": "T2",
+        "count": 1
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "move",
+        "source": "W",
+        "destination": "T4",
+        "count": 1
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "move",
+        "source": "W",
+        "destination": "T6",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T2",
+        "destination": "T6",
+        "count": 3
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "move",
+        "source": "W",
+        "destination": "F2",
+        "count": 1
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      }
+    ],
+    "updated_at": "2026-11-29T12:01:15.454657+00:00"
+  },
+  "c409b43c-3475-44c9-a5a9-caa632cfc163": {
+    "id": "c409b43c-3475-44c9-a5a9-caa632cfc163",
+    "seed": 111785003,
+    "draw_count": 1,
+    "cursor": 0,
+    "timeline": [],
+    "updated_at": "2026-11-29T14:57:19.265720+00:00"
+  },
+  "e1a2ed32-a2ce-47c7-933d-a03a4b24f553": {
+    "id": "e1a2ed32-a2ce-47c7-933d-a03a4b24f553",
+    "seed": 785122628,
+    "draw_count": 1,
+    "cursor": 2,
+    "timeline": [
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "move",
+        "source": "T4",
+        "destination": "F2",
+        "count": 1
+      }
+    ],
+    "updated_at": "2026-11-29T17:03:47.453908+00:00"
+  },
+  "b05448ed-ecf7-47b5-8347-5b6135d2de4d": {
+    "id": "b05448ed-ecf7-47b5-8347-5b6135d2de4d",
+    "seed": 3755160994,
+    "draw_count": 1,
+    "cursor": 2,
+    "timeline": [
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "move",
+        "source": "T6",
+        "destination": "T4",
+        "count": 1
+      }
+    ],
+    "updated_at": "2026-11-29T17:05:54.340168+00:00"
+  },
+  "f728026c-8bd7-41f3-8417-67265271505d": {
+    "id": "f728026c-8bd7-41f3-8417-67265271505d",
+    "seed": 2683901728,
+    "draw_count": 1,
+    "cursor": 0,
+    "timeline": [],
+    "updated_at": "2026-11-29T17:08:24.085910+00:00"
+  },
+  "3da16803-38f6-4ec5-844b-4b95611ff0e2": {
+    "id": "3da16803-38f6-4ec5-844b-4b95611ff0e2",
+    "seed": 3919876759,
+    "draw_count": 1,
+    "cursor": 1,
+    "timeline": [
+      {
+        "kind": "move",
+        "source": "T4",
+        "destination": "T2",
+        "count": 1
+      }
+    ],
+    "updated_at": "2026-11-29T17:11:34.206369+00:00"
+  },
+  "33dbb8b8-cc00-4d36-aebf-3892340aed59": {
+    "id": "33dbb8b8-cc00-4d36-aebf-3892340aed59",
+    "seed": 3183020076,
+    "draw_count": 1,
+    "cursor": 6,
+    "timeline": [
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "move",
+        "source": "W",
+        "destination": "F2",
+        "count": 1
+      }
+    ],
+    "updated_at": "2026-12-02T08:09:18.479833+00:00"
+  },
+  "f92f251c-6b4e-4f17-8e75-1b6c9eb4dd12": {
+    "id": "f92f251c-6b4e-4f17-8e75-1b6c9eb4dd12",
+    "seed": 3555496213,
+    "draw_count": 1,
+    "cursor": 104,
+    "timeline": [
+      {
+        "kind": "move",
+        "source": "T5",
+        "destination": "T7",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T5",
+        "destination": "T4",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T4",
+        "destination": "T3",
+        "count": 2
+      },
+      {
+        "kind": "move",
+        "source": "T4",
+        "destination": "T2",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T5",
+        "destination": "T4",
+        "count": 1
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "move",
+        "source": "T7",
+        "destination": "T5",
+        "count": 2
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "move",
+        "source": "W",
+        "destination": "T3",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T4",
+        "destination": "T3",
+        "count": 2
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "move",
+        "source": "W",
+        "destination": "F4",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "W",
+        "destination": "T1",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T2",
+        "destination": "T1",
+        "count": 2
+      },
+      {
+        "kind": "move",
+        "source": "T2",
+        "destination": "T1",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T3",
+        "destination": "T2",
+        "count": 6
+      },
+      {
+        "kind": "move",
+        "source": "T1",
+        "destination": "T3",
+        "count": 5
+      },
+      {
+        "kind": "move",
+        "source": "W",
+        "destination": "T1",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T3",
+        "destination": "T1",
+        "count": 6
+      },
+      {
+        "kind": "move",
+        "source": "T3",
+        "destination": "F1",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T5",
+        "destination": "F1",
+        "count": 1
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "move",
+        "source": "W",
+        "destination": "T2",
+        "count": 1
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "move",
+        "source": "W",
+        "destination": "F2",
+        "count": 1
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "move",
+        "source": "W",
+        "destination": "F2",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "W",
+        "destination": "F2",
+        "count": 1
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "move",
+        "source": "W",
+        "destination": "T3",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T6",
+        "destination": "T3",
+        "count": 1
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "move",
+        "source": "W",
+        "destination": "F3",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T4",
+        "destination": "F3",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T5",
+        "destination": "F3",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T7",
+        "destination": "F3",
+        "count": 1
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "move",
+        "source": "W",
+        "destination": "T1",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T7",
+        "destination": "T1",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "W",
+        "destination": "T7",
+        "count": 1
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "move",
+        "source": "W",
+        "destination": "T2",
+        "count": 1
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "move",
+        "source": "W",
+        "destination": "T1",
+        "count": 1
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "move",
+        "source": "W",
+        "destination": "F1",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T5",
+        "destination": "F1",
+        "count": 1
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "move",
+        "source": "W",
+        "destination": "T2",
+        "count": 1
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "move",
+        "source": "W",
+        "destination": "T7",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T6",
+        "destination": "T7",
+        "count": 1
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "move",
+        "source": "W",
+        "destination": "T4",
+        "count": 1
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "move",
+        "source": "W",
+        "destination": "T4",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T5",
+        "destination": "T4",
+        "count": 1
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "move",
+        "source": "T2",
+        "destination": "F1",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T2",
+        "destination": "T7",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "W",
+        "destination": "T7",
+        "count": 1
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "move",
+        "source": "T1",
+        "destination": "T6",
+        "count": 2
+      },
+      {
+        "kind": "move",
+        "source": "T1",
+        "destination": "F1",
+        "count": 1
+      },
+      {
+        "kind": "move",
+        "source": "T2",
+        "destination": "F1",
+        "count": 1
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "draw"
+      },
+      {
+        "kind": "move",
+        "source": "T6",
+        "destination": "T1",
+        "count": 3
+      },
+      {
+        "kind": "move",
+        "source": "T6",
+        "destination": "F2",
+        "count": 1
+      }
+    ],
+    "updated_at": "2026-12-02T08:29:01.383824+00:00"
+  }
+}

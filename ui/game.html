@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <title>Klondike Solitaire</title>
+</head>
+<body class="game-page">
+    <header class="game-header">
+        <a class="game-brand" href="{{ url_for('index') }}" aria-label="Return to home">
+            <span class="brand-mark small" aria-hidden="true">♠</span>
+            <span>Klondike</span>
+        </a>
+        <div class="game-actions">
+            <div class="timer" aria-label="Elapsed time">
+                <span class="timer-icon" aria-hidden="true"></span>
+                <span id="timer">00:00</span>
+            </div>
+            <button id="undo-button" class="header-button" type="button">Undo</button>
+            <button id="redo-button" class="header-button" type="button">Redo</button>
+            <button id="pause-button" class="header-button" type="button">Pause</button>
+            <button id="quit-button" class="header-button quit" type="button">Quit</button>
+        </div>
+    </header>
+
+    <main class="board">
+        <section class="top-row" aria-label="Stock and foundations">
+            <div class="stock-area">
+                <button id="stock" class="card-slot stock-slot" type="button" aria-label="Draw from stock"></button>
+                <div id="waste" class="card-slot waste-slot" aria-label="Waste pile"></div>
+            </div>
+            <div class="foundation-area" id="foundations" aria-label="Foundation piles">
+                <div class="card-slot foundation-slot" data-suit="spades"><span aria-hidden="true">♠</span></div>
+                <div class="card-slot foundation-slot" data-suit="hearts"><span aria-hidden="true">♥</span></div>
+                <div class="card-slot foundation-slot" data-suit="diamonds"><span aria-hidden="true">♦</span></div>
+                <div class="card-slot foundation-slot" data-suit="clubs"><span aria-hidden="true">♣</span></div>
+            </div>
+        </section>
+        <section id="tableau" class="tableau" aria-label="Tableau"></section>
+    </main>
+
+    <div id="pause-overlay" class="overlay" hidden>
+        <div class="dialog">
+            <p class="eyebrow">Game paused</p>
+            <h2>Take your time</h2>
+            <button id="resume-button" class="primary-button" type="button">Resume</button>
+        </div>
+    </div>
+
+    <div id="quit-overlay" class="overlay" hidden>
+        <div class="dialog">
+            <p class="eyebrow">Leave game?</p>
+            <h2>End this round?</h2>
+            <div class="dialog-actions">
+                <button id="cancel-quit" class="secondary-button" type="button">Keep Playing</button>
+                <button id="confirm-quit" class="primary-button danger" type="button">Quit Game</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="win-overlay" class="overlay" hidden>
+        <div class="dialog">
+            <p class="eyebrow">All foundations complete</p>
+            <h2>You won!</h2>
+            <button id="new-win-game" class="primary-button" type="button">New Game</button>
+        </div>
+    </div>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

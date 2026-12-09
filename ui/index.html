@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <title>Klondike Solitaire</title>
+</head>
+<body class="landing-page">
+    <main class="landing-shell">
+        <div class="landing-brand">
+            <span class="brand-mark" aria-hidden="true">♠</span>
+            <h1>Klondike Solitaire</h1>
+        </div>
+
+        <div class="landing-card">
+            <!-- <p class="eyebrow">Classic solitaire</p> -->
+            <h2>Ready to play?</h2>
+            <p class="landing-copy">Build each foundation from Ace to King.</p>
+            <button id="new-game-button" class="primary-button" type="button">
+                <span>New Game</span>
+                <span aria-hidden="true">→</span>
+            </button>
+            <button id="resume-button" class="secondary-button" type="button">Resume Game</button>
+        </div>
+    </main>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
